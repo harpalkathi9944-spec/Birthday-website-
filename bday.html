@@ -1,0 +1,258 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 🐣</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@700&family=Sacramento&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe3f0, #ffd6b8, #fffdc7);
+  text-align: center;
+  color: #033e5b;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "✨✨🎈🎉🦋🎀";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  font-size: 40px;
+  color: rgba(255,255,255,0.3);
+  animation: bgSparkle 20s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes bgSparkle {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#typing {
+  font-family: 'Pacifico', cursive;
+  font-size: 30px;
+  margin-top: 70px;
+  background: linear-gradient(90deg, #6ec6ff, #3f87ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  z-index: 1;
+}
+
+.center-btn {
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.start-btn {
+  padding: 16px 22px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  color: white;
+  width: 85%;
+  box-shadow: 0 10px 25px rgba(255,120,160,0.4);
+  cursor: pointer;
+}
+
+#wish {
+  display: none;
+  padding: 20px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #045d82;
+  position: relative;
+  z-index: 1;
+}
+
+.gallery {
+  display: none;
+  padding: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.photo {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.photo img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* Decorations inside photos */
+.photo1::after { content: "🍦✨"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo2::after { content: "🎀🎉"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo3::after { content: "🦋🍭"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo4::after { content: "✨🎈"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo5::after { content: "🍭🩷"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo6::after { content: "🎉🍦"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo7::after { content: "🌸✨"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo8::after { content: "🩷🍓"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo9::after { content: "🎈🦋"; position: absolute; top:10px; left:10px; font-size:24px;}
+.photo10::after { content: "🍭🎀"; position: absolute; top:10px; left:10px; font-size:24px;}
+
+.falling {
+  position: absolute;
+  font-size: 22px;
+  pointer-events: none;
+  animation: fall 6s linear forwards;
+}
+
+@keyframes fall {
+  from { transform: translateY(-50px); }
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.love-word {
+  position: absolute;
+  font-weight: bold;
+  pointer-events: none;
+  z-index: 10;
+}
+</style>
+</head>
+<body>
+
+<div id="typing"></div>
+
+<div class="center-btn">
+  <button class="start-btn" onclick="startCelebration()">
+    Heyy Candy, click here ✨
+  </button>
+</div>
+
+<div id="wish">
+  Happy Birthday my baby love 🐣💙  
+  You are my calm, my smile, my safe place.  
+  Every moment with you feels gentle and warm,  
+  like waves touching the shore 🌊  
+  I wish you endless happiness, peace,  
+  and love today and always ✨
+</div>
+
+<section class="gallery" id="gallery">
+  <div class="grid">
+
+    <div class="photo photo1">
+      <img src="https://lh3.googleusercontent.com/d/1nOXpGD9oeaYZupmK5e0UHt-ig2c9PxVJ">
+    </div>
+
+    <div class="photo photo2">
+      <img src="https://lh3.googleusercontent.com/d/16sVaEKCiAFzBPMb__ESFCsHTOaFjc999">
+    </div>
+
+    <div class="photo photo3">
+      <img src="https://lh3.googleusercontent.com/d/1yUTG3UORErvgTEbYQLZTy0ZcSomHDAS_">
+    </div>
+
+    <div class="photo photo4">
+      <img src="https://lh3.googleusercontent.com/d/1-AhFIjaEQ8hzaHfM_IhhwqY4HvsJjE0j">
+    </div>
+
+    <div class="photo photo5">
+      <img src="https://lh3.googleusercontent.com/d/1J-i7TYHndStVyCRhXTe0hDLIGqUPtdBH">
+    </div>
+
+    <div class="photo photo6">
+      <img src="https://lh3.googleusercontent.com/d/1BQjNfzIWXaJURtffRWB4U6Wp6PxMcTrv">
+    </div>
+
+    <div class="photo photo7">
+      <img src="https://lh3.googleusercontent.com/d/1bTiuL0weEDgtiL5MlCNwzgo2BbWJpafa">
+    </div>
+
+    <div class="photo photo8">
+      <img src="https://lh3.googleusercontent.com/d/1ggcU9JIsiQr1nFTkFclibmkya564wPk5">
+    </div>
+
+    <div class="photo photo9">
+      <img src="https://lh3.googleusercontent.com/d/1jGsU_puHoOfjxVkogQljEzjh0xUgD7RW">
+    </div>
+
+    <div class="photo photo10">
+      <img src="https://lh3.googleusercontent.com/d/1_cacYuqPqaT_G5DEZaWhEu0X2BUY9CSY">
+    </div>
+
+  </div>
+</section>
+
+<audio id="song" loop>
+  <source src="https://www.orangefreesounds.com/wp-content/uploads/2016/08/Happy-birthday-instrumental.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+const text="Happy Birthday My Baby Love 🐣";
+let i=0;
+function typeText(){
+  if(i<text.length){
+    document.getElementById("typing").textContent+=text.charAt(i);
+    i++;
+    setTimeout(typeText,100);
+  }
+}
+typeText();
+
+function startCelebration(){
+  document.getElementById("wish").style.display="block";
+  document.getElementById("gallery").style.display="block";
+
+  document.getElementById("song").play().catch(()=>{});
+
+  const symbols=["🍦","🎀","🦋","🍭","✨","🎉"];
+  setInterval(()=>{
+    const d=document.createElement("div");
+    d.className="falling";
+    d.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    d.style.left=Math.random()*window.innerWidth+"px";
+    document.body.appendChild(d);
+    setTimeout(()=>d.remove(),7000);
+  },300);
+
+  const words=["Beautiful✨","Strawberry🍓","Candy🍬","Cutu💖","Baby🐣","Babli🩷"];
+  setInterval(()=>{
+    const w=document.createElement("div");
+    w.className="love-word";
+    w.textContent=words[Math.floor(Math.random()*words.length)];
+    w.style.left=Math.random()*window.innerWidth+"px";
+    w.style.top=window.innerHeight+"px";
+    w.style.color="#ff69b4";
+    document.body.appendChild(w);
+    let y=window.innerHeight;
+    const id=setInterval(()=>{
+      y-=1;
+      w.style.top=y+"px";
+      if(y<-50){clearInterval(id);w.remove();}
+    },30);
+  },600);
+}
+</script>
+
+</body>
+</html>
